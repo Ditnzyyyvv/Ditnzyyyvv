@@ -6,9 +6,9 @@
 
 # Aditya Anugrah
 
-Pelajar di [SMKS Informatika Sumedang](https://smkifsu.sch.id/) · Web & Game Dev
+Web / Game / Artifical Intelligence
 
-<sub>聲の形 &nbsp;·&nbsp; Pelan-pelan belajar, pelan-pelan bertumbuh.</sub>
+<sub>Kadang Annoying kadang Innoyang. Anime / Manga / Film Lover</sub>
 
 </div>
 
@@ -16,11 +16,12 @@ Pelajar di [SMKS Informatika Sumedang](https://smkifsu.sch.id/) · Web & Game De
 
 ### Tentang Aku
 
-Halo, aku **Aditya Anugrah** (`@Ditnzyyyvv`). Saat ini aku pelajar di **[SMKS Informatika Sumedang](https://smkifsu.sch.id/)** yang lagi fokus belajar bikin web dan eksplorasi pembuatan game.
+Halo, saya Aditya Anugrah, biasa dipanggil Adit, Dit, saya seorang pelajar. Saya suka belajar mengenai sesuatu yang baru, saya juga menyukai pemograman.
 
 - **Web:** banyak ngulik **Laravel, PHP, JavaScript, dan TypeScript**.
+- **AI** sedang belajar dan memahami sistem AI **Gemini, Claude, Groq, ChatGpt**
 - **Game & Mobile:** tertarik bikin game pakai **Godot Engine** dan belajar **Dart / Flutter**.
-- **Lainnya:** lagi belajar nulis kode yang lebih rapi, UI/UX, serta melatih *public speaking*.
+- **Lainnya:** lagi belajar nulis kode yang lebih rapi, UI/UX, serta melatih _public speaking_.
 
 ---
 
@@ -41,7 +42,7 @@ Halo, aku **Aditya Anugrah** (`@Ditnzyyyvv`). Saat ini aku pelajar di **[SMKS In
   </a>
 </p>
 
-**AI *(masih belajar)***
+**AI _(masih belajar)_**
 
 <p>
   <img src="https://img.shields.io/badge/Google_Gemini-6C8EBF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
