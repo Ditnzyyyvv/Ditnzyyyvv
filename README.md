@@ -1,82 +1,59 @@
 <p align="center">
-  <img src="IMG/banner-a-silent-voice.jpg" alt="A Silent Voice — Banner Profil Aditya Anugrah" width="100%" />
+  <img src="IMG/banner-a-silent-voice.jpg" alt="A Silent Voice — Aditya Anugrah" width="100%" />
 </p>
 
 <div align="center">
 
 # Aditya Anugrah
 
-**Pelajar · Web & Game Developer** — [SMKS Informatika Sumedang](https://smkifsu.sch.id/)
+Pelajar di [SMKS Informatika Sumedang](https://smkifsu.sch.id/) · Web & Game Dev
 
-<sub>聲の形 &nbsp;·&nbsp; <i>"Membangun karya dengan tenang, rapi, dan terus bertumbuh."</i></sub>
+<sub>聲の形 &nbsp;·&nbsp; Pelan-pelan belajar, pelan-pelan bertumbuh.</sub>
 
 </div>
 
-<br />
+---
+
+### Tentang Aku
+
+Halo, aku **Aditya Anugrah** (`@Ditnzyyyvv`). Saat ini aku pelajar di **[SMKS Informatika Sumedang](https://smkifsu.sch.id/)** yang lagi fokus belajar bikin web dan eksplorasi pembuatan game.
+
+- **Web:** banyak ngulik **Laravel, PHP, JavaScript, dan TypeScript**.
+- **Game & Mobile:** tertarik bikin game pakai **Godot Engine** dan belajar **Dart / Flutter**.
+- **Lainnya:** lagi belajar nulis kode yang lebih rapi, UI/UX, serta melatih *public speaking*.
 
 ---
 
-### Tentang Saya
+### Proyek
 
-Halo, saya **Aditya Anugrah** (`@Ditnzyyyvv`), seorang pelajar di **[SMKS Informatika Sumedang](https://smkifsu.sch.id/)** yang memiliki ketertarikan besar pada pengembangan web dan pembuatan game. Saya juga sedang belajar memanfaatkan AI sebagai asisten coding untuk membantu proses belajar dan mengerjakan proyek.
+> **[SiLab](https://github.com/Ditnzyyyvv/SiLab)** — Web untuk mencatat dan memantau aset laboratorium sekolah.  
+> <img src="https://img.shields.io/badge/Laravel-D96B78?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/Blade-5E97B0?style=flat-square&logo=laravel&logoColor=white" alt="Blade" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
 
-- **Fokus Utama:** Pengembangan aplikasi web dengan **Laravel, PHP, TypeScript, dan JavaScript**.
-- **Eksplorasi & Minat:** Pengembangan game indie menggunakan **Godot Engine** serta aplikasi mobile dengan **Dart & Flutter**.
-- **Eksplorasi AI *(Masih Belajar)*:** Membiasakan diri memakai AI coding assistant untuk belajar konsep baru, mencari solusi *bug*, dan menyusun dokumentasi proyek.
-- **Pengembangan Diri:** Terus mengasah *clean code*, desain UI/UX modern, serta keterampilan *Public Speaking* dan komunikasi tim.
+<sub>Lihat proyek lainnya di <a href="https://github.com/Ditnzyyyvv?tab=repositories">repositori GitHub →</a></sub>
 
 ---
 
-### Proyek Pilihan
+### Tools & Teknologi
 
-> #### [SiLab](https://github.com/Ditnzyyyvv/SiLab)
-> Website layanan pencatatan, pengelolaan, dan pemeliharaan aset di Laboratorium Sekolah agar proses inventarisasi lebih tertata, transparan, dan mudah dipantau.
->
-> <img src="https://img.shields.io/badge/Laravel-D96B78?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/Blade-5E97B0?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-
-<sub>Lihat proyek dan eksperimen lainnya di <a href="https://github.com/Ditnzyyyvv?tab=repositories">daftar repositori GitHub →</a></sub>
-
----
-
-### Keahlian & Teknologi
-
-#### Pengembangan Web
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,laravel&theme=light" alt="HTML, CSS, JavaScript, TypeScript, PHP, Laravel" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,godot,dart,flutter,py,figma,git,github,vscode&perline=7&theme=light" alt="Tech Stack" />
   </a>
 </p>
 
-#### Game & Aplikasi Mobile
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,dart,flutter,py&theme=light" alt="Godot, Dart, Flutter, Python" />
-  </a>
-</p>
+**AI *(masih belajar)***
 
-#### Desain & Alur Kerja
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,git,github,vscode&theme=light" alt="Figma, Git, GitHub, VS Code" />
-  </a>
-</p>
-
-#### AI & Coding Assistant *(Masih Belajar)*
 <p>
   <img src="https://img.shields.io/badge/Google_Gemini-6C8EBF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/Prompting-D4829C?style=for-the-badge&logo=openai&logoColor=white" alt="Prompting" />
-  <img src="https://img.shields.io/badge/AI_Assisted_Coding-5E97B0?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="AI Assisted Coding" />
+  <img src="https://img.shields.io/badge/AI_Coding-5E97B0?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="AI Coding" />
 </p>
 
-> *Catatan: Bagian ini masih dalam tahap belajar dan eksplorasi bertahap.*
-
-- **Teman Belajar & Debugging:** Menggunakan AI untuk memahami konsep baru, mencari penyebab *error*, dan membantu merapikan struktur kode.
-- **Latihan Memberi Arahan (Prompting):** Belajar menjelaskan kebutuhan, memilih arah desain, dan memberi revisi agar hasil dari AI lebih tepat guna.
-- **Bantuan Dokumentasi & Ide Awal:** Memanfaatkan AI untuk membantu menyusun dokumentasi proyek seperti *README* dan mencoba ide awal lebih cepat.
+<sub>Masih tahap belajar pakai AI sebagai teman diskusi ngoding — mulai dari nyari solusi error, latihan ngasih arahan yang jelas, sampai bantu rapihin dokumentasi proyek.</sub>
 
 ---
 
-### Kontak & Media Sosial
+### Kontak
 
 <p>
   <a href="https://github.com/Ditnzyyyvv" target="_blank">
@@ -99,6 +76,5 @@ Halo, saya **Aditya Anugrah** (`@Ditnzyyyvv`), seorang pelajar di **[SMKS Inform
 ---
 
 <p align="center">
-  <i>"Cintai dirimu sendiri, dan jangan pernah berhenti belajar."</i><br />
-  <sub>— Aditya Anugrah · Terima kasih sudah berkunjung 🌸</sub>
+  <i>"Love yourself and never stop learning."</i> 🌸
 </p>
