@@ -14,7 +14,7 @@ Web / Game / Artifical Intelligence
 
 ---
 
-### Tentang Aku
+### Tentang Saya
 
 Halo, saya Aditya Anugrah, biasa dipanggil Adit, Dit, saya seorang pelajar. Saya suka belajar mengenai sesuatu yang baru, saya juga menyukai pemograman.
 
